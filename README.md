@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> There is no replacement.
+
 # Dapr Skaffold Example
 
 ## Overview
